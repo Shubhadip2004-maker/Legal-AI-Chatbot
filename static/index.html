@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Legal Advice Chatbot</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="mark" aria-hidden="true">⚖️</div>
+    <div class="grow"><h1>Smart Legal Advice</h1><p>Plain-language answers to everyday legal questions</p></div>
+    <div class="tools">
+      <button class="ghost" id="info" type="button">Model info</button>
+      <button class="ghost" id="reset" type="button">New chat</button>
+    </div>
+  </header>
+  <div class="note">General information only, not legal advice. Laws differ by state, so confirm with a lawyer.</div>
+  <div id="log" role="log" aria-live="polite" aria-label="Conversation"></div>
+  <div class="bar">
+    <textarea id="q" rows="1" maxlength="500" aria-label="Type your legal question" placeholder="Describe your situation in your own words…"></textarea>
+    <button class="send" id="send" type="button">Ask</button>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

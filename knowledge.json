@@ -1,0 +1,519 @@
+{
+ "topics": [
+  {
+   "id": "deposit",
+   "cat": "Tenancy",
+   "title": "Getting a rental deposit back",
+   "summary": "A landlord normally has to return the deposit when you vacate, after deducting only genuine dues such as unpaid rent or damage beyond normal wear.",
+   "know": [
+    "Your rent agreement is the main document. Check the deposit amount and the return terms.",
+    "Many states limit how much deposit can be taken. Check your state’s rent law.",
+    "Holding the deposit without reason can be challenged."
+   ],
+   "steps": [
+    "Give written notice of vacating as per the agreement.",
+    "Take dated photos or video of the home when you leave and ask for a handover note.",
+    "Send a written request (email and registered post) asking for the deposit within 15 days.",
+    "If ignored, send a legal notice through a lawyer, then approach the civil court or rent authority."
+   ],
+   "help": [
+    "Local rent authority or civil court",
+    "Free legal aid: NALSA helpline 15100"
+   ],
+   "keywords": [
+    "!deposit",
+    "!security deposit",
+    "!landlord",
+    "!tenant",
+    "!rent",
+    "refund",
+    "return money",
+    "flat",
+    "house owner",
+    "!kiraya",
+    "!kirayedar",
+    "makan malik"
+   ]
+  },
+  {
+   "id": "evict",
+   "cat": "Tenancy",
+   "title": "Eviction and notice from a landlord",
+   "summary": "A landlord cannot lawfully throw you out overnight, cut utilities or change locks. Eviction generally needs proper notice and, if you refuse, a court or rent authority order.",
+   "know": [
+    "Notice periods depend on your agreement and state rent law.",
+    "Valid grounds usually include non-payment of rent, misuse of the property or the owner’s genuine need.",
+    "Forced eviction can be reported to the police."
+   ],
+   "steps": [
+    "Do not sign anything you do not understand.",
+    "Keep your rent agreement, rent receipts and bank transfer proof safe.",
+    "Reply to any notice in writing and keep a copy.",
+    "If threatened, call the police and consult a lawyer or legal-aid centre."
+   ],
+   "help": [
+    "Police: 112 if you feel unsafe",
+    "Free legal aid: NALSA helpline 15100"
+   ],
+   "keywords": [
+    "!evict",
+    "!vacate",
+    "!landlord",
+    "!tenant",
+    "!rent",
+    "throw out",
+    "kick out",
+    "leave the house",
+    "notice",
+    "rent increase",
+    "lock",
+    "!kiraya",
+    "!kirayedar",
+    "makan malik",
+    "threw me out",
+    "thrown out",
+    "forced out"
+   ]
+  },
+  {
+   "id": "refund",
+   "cat": "Consumer",
+   "title": "Defective product or refused refund",
+   "summary": "Under the Consumer Protection Act, 2019, you can seek repair, replacement, refund or compensation for defective goods and poor service.",
+   "know": [
+    "Keep the bill, warranty card and chats or emails with the seller.",
+    "Terms like “no refund” do not remove your rights for defective goods.",
+    "Consumer complaints can be filed online and are usually low-cost."
+   ],
+   "steps": [
+    "Send a written complaint to the seller or company and set a reasonable deadline.",
+    "Call the National Consumer Helpline 1915 for mediation.",
+    "Send a legal notice if there is no response.",
+    "File a complaint with the District Consumer Commission, online through e-Daakhil."
+   ],
+   "help": [
+    "National Consumer Helpline: 1915",
+    "e-Daakhil portal for online filing"
+   ],
+   "keywords": [
+    "!defective",
+    "!faulty",
+    "!warranty",
+    "!replacement",
+    "refund",
+    "shop",
+    "product",
+    "bought",
+    "purchase",
+    "bill",
+    "order",
+    "damaged",
+    "service",
+    "!consumer",
+    "dukaan",
+    "kharab"
+   ]
+  },
+  {
+   "id": "cyber",
+   "cat": "Criminal",
+   "title": "Online fraud and cyber crime",
+   "summary": "Act fast. Quick reporting gives the best chance of freezing the money.",
+   "know": [
+    "Banks can sometimes block the transfer if told within hours.",
+    "Never share OTPs, PINs or screen access.",
+    "Keep every screenshot, number, link and transaction ID."
+   ],
+   "steps": [
+    "Call 1930 immediately and report the transaction.",
+    "Inform your bank or wallet provider and ask them to block the transaction and card.",
+    "File a complaint at cybercrime.gov.in.",
+    "Also file an FIR at the nearest police station or cyber cell."
+   ],
+   "help": [
+    "Cyber crime helpline: 1930",
+    "cybercrime.gov.in",
+    "Police: 112"
+   ],
+   "keywords": [
+    "!fraud",
+    "!scam",
+    "!cheated",
+    "!otp",
+    "!upi",
+    "!hacked",
+    "online",
+    "phishing",
+    "money transferred",
+    "cyber",
+    "fake",
+    "blackmail",
+    "bank"
+   ]
+  },
+  {
+   "id": "wages",
+   "cat": "Employment",
+   "title": "Unpaid or delayed salary",
+   "summary": "Employers must pay wages on time and cannot make unlawful deductions. Unpaid wages can be recovered through the labour authorities.",
+   "know": [
+    "Your offer letter, payslips and bank statements are your best evidence.",
+    "Withholding your salary as a penalty is generally not allowed.",
+    "Rules on wage dates and deductions can vary by state and type of work."
+   ],
+   "steps": [
+    "Email HR or your employer listing the exact months and amounts due.",
+    "Keep proof of the work you did and your attendance.",
+    "Send a legal notice if there is no reply.",
+    "Complain to the Labour Commissioner’s office, or approach the labour court."
+   ],
+   "help": [
+    "Local Labour Commissioner’s office",
+    "Free legal aid: NALSA helpline 15100"
+   ],
+   "keywords": [
+    "!salary",
+    "!wages",
+    "!unpaid",
+    "!payslip",
+    "not paid",
+    "pay",
+    "employer",
+    "company",
+    "boss",
+    "overtime",
+    "dues",
+    "bonus",
+    "!tankhwah",
+    "!vetan"
+   ]
+  },
+  {
+   "id": "fired",
+   "cat": "Employment",
+   "title": "Termination, resignation and notice period",
+   "summary": "Your rights depend on your contract and the type of establishment. Dismissal without notice, pay in lieu or a fair reason can often be challenged.",
+   "know": [
+    "Read the termination clause and notice period in your appointment letter.",
+    "Final dues, such as salary, leave encashment and gratuity where applicable, must be settled.",
+    "Employers should provide a relieving letter once dues are cleared."
+   ],
+   "steps": [
+    "Ask for the termination reason and the notice in writing.",
+    "Do not sign a resignation unless you agree to it.",
+    "Request your full and final settlement in writing.",
+    "Raise a dispute with the Labour Commissioner or consult an employment lawyer."
+   ],
+   "help": [
+    "Local Labour Commissioner’s office",
+    "Free legal aid: NALSA helpline 15100"
+   ],
+   "keywords": [
+    "!fired",
+    "!terminate",
+    "!dismiss",
+    "!resign",
+    "!laid off",
+    "layoff",
+    "notice period",
+    "sacked",
+    "experience letter",
+    "full and final",
+    "relieving",
+    "job",
+    "!naukri",
+    "nikal diya"
+   ]
+  },
+  {
+   "id": "divorce",
+   "cat": "Family",
+   "title": "Divorce, maintenance and custody",
+   "summary": "Divorce is governed by the personal law that applies to you (for example Hindu, Muslim, Christian or Special Marriage Act). Mutual consent is usually faster than a contested case.",
+   "know": [
+    "Family courts handle divorce, maintenance and child custody.",
+    "Child custody decisions focus on the child’s welfare.",
+    "Maintenance can be claimed by an eligible spouse or child, depending on need and income."
+   ],
+   "steps": [
+    "Collect marriage proof, income details and any evidence relevant to your case.",
+    "Try counselling or mediation at the family court if suitable.",
+    "Consult a family lawyer to choose between mutual and contested divorce.",
+    "File a petition in the family court with jurisdiction over your area."
+   ],
+   "help": [
+    "Family court or its mediation centre",
+    "Free legal aid (if eligible): NALSA 15100"
+   ],
+   "keywords": [
+    "!divorce",
+    "!alimony",
+    "!maintenance",
+    "!custody",
+    "!separation",
+    "!marriage",
+    "husband",
+    "wife",
+    "spouse",
+    "child",
+    "annulment",
+    "mutual consent",
+    "!talaq",
+    "!shaadi",
+    "pati",
+    "patni"
+   ]
+  },
+  {
+   "id": "dv",
+   "cat": "Family",
+   "title": "Domestic violence and dowry harassment",
+   "summary": "You have legal protection. The Protection of Women from Domestic Violence Act, 2005 provides protection orders, residence and monetary relief, and dowry harassment is a criminal offence.",
+   "know": [
+    "You can seek protection even without filing a divorce.",
+    "A Protection Officer or the magistrate can help you get safe shelter.",
+    "Medical reports, messages and photos are useful evidence."
+   ],
+   "steps": [
+    "If you are in danger, call 112 now or go to a safe place.",
+    "Call the Women Helpline 181 for counselling and shelter.",
+    "Get a medical examination if injured and keep the report.",
+    "File an FIR or approach a Protection Officer, and consult a lawyer or legal-aid centre."
+   ],
+   "help": [
+    "Emergency: 112",
+    "Women Helpline: 181",
+    "Free legal aid: NALSA helpline 15100"
+   ],
+   "keywords": [
+    "!abuse",
+    "!violence",
+    "!dowry",
+    "!beat",
+    "!beating",
+    "!harass",
+    "in-laws",
+    "hit",
+    "threat",
+    "torture",
+    "domestic",
+    "498a",
+    "cruelty",
+    "!dahej",
+    "maarpeet"
+   ]
+  },
+  {
+   "id": "fir",
+   "cat": "Criminal",
+   "title": "Filing an FIR or police complaint",
+   "summary": "For a serious (cognisable) offence, the police must register an FIR. You are entitled to a free copy.",
+   "know": [
+    "A “Zero FIR” can be registered at any police station, even outside the area.",
+    "Give facts clearly: what, when, where and who, and sign only after reading it.",
+    "Police cannot ignore a cognisable complaint."
+   ],
+   "steps": [
+    "Go to the nearest police station with your ID and any evidence.",
+    "Ask for the FIR to be recorded and take a free copy.",
+    "If refused, send your complaint in writing to the Superintendent of Police.",
+    "You can also approach the Magistrate to direct the police to register the case."
+   ],
+   "help": [
+    "Police: 112",
+    "Free legal aid: NALSA helpline 15100"
+   ],
+   "keywords": [
+    "!fir",
+    "!police",
+    "!complaint",
+    "!theft",
+    "!stolen",
+    "report",
+    "robbery",
+    "lost",
+    "crime",
+    "station",
+    "refused to register",
+    "harassment",
+    "!chori",
+    "thana"
+   ]
+  },
+  {
+   "id": "arrest",
+   "cat": "Criminal",
+   "title": "Arrest, bail and your rights",
+   "summary": "If arrested, you have basic rights that the police must respect. Bail rules depend on the seriousness of the offence.",
+   "know": [
+    "You must be told the grounds of arrest and can inform a family member or friend.",
+    "You must be produced before a magistrate within 24 hours.",
+    "You have a right to a lawyer, and free legal aid if you cannot afford one."
+   ],
+   "steps": [
+    "Stay calm, give your name and address, and do not sign blank papers.",
+    "Ask to speak to a lawyer, or request the District Legal Services Authority.",
+    "Do not make statements without legal advice.",
+    "A lawyer can apply for bail before the magistrate or sessions court."
+   ],
+   "help": [
+    "Free legal aid: NALSA helpline 15100",
+    "District Legal Services Authority"
+   ],
+   "keywords": [
+    "!arrest",
+    "!arrested",
+    "!bail",
+    "!detained",
+    "!custody",
+    "jail",
+    "lockup",
+    "remand",
+    "lawyer",
+    "court",
+    "accused",
+    "summon"
+   ]
+  },
+  {
+   "id": "title",
+   "cat": "Property",
+   "title": "Buying land or a flat safely",
+   "summary": "Before paying, confirm that the seller truly owns the property and that it has no loans or disputes.",
+   "know": [
+    "Check the chain of ownership documents going back about 30 years.",
+    "An encumbrance certificate shows registered loans or transfers.",
+    "For under-construction homes, check the project’s RERA registration."
+   ],
+   "steps": [
+    "Ask for the sale deed, tax receipts, mutation records and approved plan.",
+    "Get an encumbrance certificate from the Sub-Registrar office.",
+    "Have a property lawyer verify the title.",
+    "Pay by bank transfer, sign a registered sale deed and complete mutation."
+   ],
+   "help": [
+    "Sub-Registrar office",
+    "State RERA authority",
+    "A property lawyer for title verification"
+   ],
+   "keywords": [
+    "!title",
+    "!sale deed",
+    "!registry",
+    "!encumbrance",
+    "buy",
+    "purchase",
+    "land",
+    "plot",
+    "property",
+    "builder",
+    "rera",
+    "mutation",
+    "flat",
+    "!zameen"
+   ]
+  },
+  {
+   "id": "inherit",
+   "cat": "Property",
+   "title": "Inheritance, wills and property disputes",
+   "summary": "Inheritance depends on whether there is a will and on your personal law. A registered will is easier to prove, and shares otherwise follow succession law.",
+   "know": [
+    "A legal heir certificate or succession certificate helps in transferring bank and property records.",
+    "Co-owners can seek partition through agreement or a court.",
+    "Encroachment and boundary issues can be taken to the civil court."
+   ],
+   "steps": [
+    "Collect the death certificate, the will (if any) and property papers.",
+    "Apply for a legal heir certificate from the local revenue office.",
+    "Try a written family settlement first, since it is quicker and cheaper.",
+    "If that fails, consult a civil lawyer about a partition or declaration suit."
+   ],
+   "help": [
+    "Local revenue office (tehsil)",
+    "Civil court",
+    "Free legal aid (if eligible): NALSA 15100"
+   ],
+   "keywords": [
+    "!inherit",
+    "!inheritance",
+    "!will",
+    "!succession",
+    "!partition",
+    "!ancestral",
+    "encroach",
+    "boundary",
+    "neighbour",
+    "legal heir",
+    "father",
+    "died",
+    "share",
+    "!wasiyat",
+    "!jaidad"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "name": "Tenancy",
+   "example": "My landlord is not returning my deposit"
+  },
+  {
+   "name": "Consumer",
+   "example": "The shop won’t refund a defective phone"
+  },
+  {
+   "name": "Family",
+   "example": "What are the steps to get a divorce?"
+  },
+  {
+   "name": "Employment",
+   "example": "My employer hasn’t paid my salary for two months"
+  },
+  {
+   "name": "Criminal",
+   "example": "How do I file an FIR at the police station?"
+  },
+  {
+   "name": "Property",
+   "example": "How can I check if a land title is clear?"
+  }
+ ],
+ "followups": {
+  "Tenancy": {
+   "docs": "Rent agreement, rent receipts or bank-transfer proof, ID proofs, any notice or messages exchanged with the landlord, and handover photos.",
+   "time": "A written demand often gets a reply within 15–30 days. Rent or civil court cases can take months to years, so a settlement is usually faster.",
+   "cost": "Notices and talking to the rent authority cost little. Court fees depend on the claim amount, and you may qualify for free legal aid through NALSA (15100)."
+  },
+  "Consumer": {
+   "docs": "The bill or invoice, warranty card, order details, photos of the defect, and all emails or chats with the seller.",
+   "time": "Consumer Commissions aim to decide many cases within a few months, though it varies with the case.",
+   "cost": "Filing fees are modest and depend on the claim value (none for small claims). You can file online without a lawyer."
+  },
+  "Family": {
+   "docs": "Marriage certificate, ID and address proof, income proofs, children’s birth certificates, and relevant messages, photos or medical reports.",
+   "time": "A mutual-consent divorce often takes around 6–18 months. Contested cases can take years.",
+   "cost": "Lawyer fees vary widely. Family courts offer mediation, and eligible people can get free legal aid through NALSA (15100)."
+  },
+  "Employment": {
+   "docs": "Offer or appointment letter, payslips, bank statements, ID card, attendance proof and emails about the dispute.",
+   "time": "Labour authorities often start conciliation within weeks to months. Court cases take longer.",
+   "cost": "Complaints to the Labour Commissioner are generally free, and free legal aid may be available through NALSA (15100)."
+  },
+  "Criminal": {
+   "docs": "ID proof, written details of the incident, evidence such as photos, messages or bank records, and names or contacts of witnesses.",
+   "time": "An FIR should be registered at once for serious offences. Investigations and trials can take months to years.",
+   "cost": "Filing an FIR is free. If you cannot afford a lawyer, free legal aid is available through the District Legal Services Authority (NALSA 15100)."
+  },
+  "Property": {
+   "docs": "Sale deed, tax receipts, mutation records, encumbrance certificate, approved building plan, ID proofs, and RERA registration for new projects.",
+   "time": "Verification often takes 1–3 weeks. Registration happens on the day of signing, and mutation can take weeks.",
+   "cost": "Costs include stamp duty and registration charges (which vary by state) plus lawyer fees for verification."
+  }
+ },
+ "followup_labels": {
+  "docs": "Documents to keep ready",
+  "time": "How long it may take",
+  "cost": "Cost and free help"
+ }
+}
